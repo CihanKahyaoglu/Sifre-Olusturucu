@@ -1,0 +1,35 @@
+import random
+import string
+
+print("Şifre Oluşturmaya Hoşgeldin Kenks")
+while True:
+    print("1 - Sadece Harfler.")
+    print("2 - Harfler ve Sayılar")
+    print("3 - Harf, Sayılar, ve Karakterler")
+
+    seçim = input("Hangisini Seçiyon Kenks: ")
+
+    if seçim == "1":
+        karaktler = string.ascii_letters
+    elif seçim == "2":
+        karaktler = string.ascii_letters + string.digits
+    elif seçim == "3":
+        karaktler = string.ascii_letters + string.digits + string.punctuation
+    else:
+        print(" ")
+        print("DOĞRU GİR LA")
+        continue
+
+    uzunluk = int(input("Uzunluk Gir Kenks: "))
+    şifre = ''.join(random.choice(karaktler) for _ in range(uzunluk))
+
+    print(" ")
+    print(f"Şifren Bu: {şifre}")
+    cevap = input("Başka Şifre İstiyor musun: ").lower()
+    if cevap == "evet":
+        print(" ")
+        print("Devam Ediliyor...")
+    else:
+        print(" ")
+        print("Bitiriliyor...")
+        break

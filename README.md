@@ -1,0 +1,1 @@
+"# Password Generator (Sifre Olusturucu)A simple Python project that creates random passwords based on user choices.## Features- Option 1: Only letters- Option 2: Letters + Numbers- Option 3: Letters + Numbers + Special characters- Loops until user decides to stop## Modules Used- `random` for random selections- `string` for predefined character sets" 
